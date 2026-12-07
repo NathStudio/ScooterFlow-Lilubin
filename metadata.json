@@ -1,0 +1,6 @@
+{
+  "name": "Scooterflow",
+  "description": "Prototype 3D jouable de trottinette freestyle avec physique temps réel, skatepark modulaire et support manette twin-stick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
